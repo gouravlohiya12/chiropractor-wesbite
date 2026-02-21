@@ -1,0 +1,5 @@
+{
+  "name": "AlignWell Chiropractic",
+  "description": "Premium chiropractic care focused on results without cracking or twisting. Expert pain relief and wellness in a calm, modern environment.",
+  "requestFramePermissions": ["geolocation"]
+}
